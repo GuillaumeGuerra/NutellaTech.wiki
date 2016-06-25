@@ -1,7 +1,7 @@
 # Welcome pack
 
 Install the following components :
-VS2015
+VS2015<br/>
 .net Core RC2 : [link](https://go.microsoft.com/fwlink/?LinkId=798481)
 latest version of nuget extension : [link](https://dist.nuget.org/visualstudio-2015-vsix/v3.5.0-beta/NuGet.Tools.vsix)
 
